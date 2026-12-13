@@ -1,21 +1,16 @@
-<p align="center">
-  <img title="London.js Monthly Meetup | #London.js" src="https://raw.githubusercontent.com/londonjs/.github/refs/heads/main/images/londonjsbanner.jpg" alt="London.js Banner"/>
-</p>
+<img  title="London.js Monthly Meetup | #London.js" width="75%" height="75%" alt="London.js Banner" src="https://github.com/user-attachments/assets/8268b4fc-183d-48f8-bf14-eb1d1a7f46c1" alt="London.js Banner"/>
 
-
-# London.js
-
-Welcome to the London.js GitHub organization! We're a community-driven JavaScript meetup that brings together developers of all skill levels in London for monthly gatherings focused on JavaScript and related technologies.
+Welcome to London.js! We're a community-driven JavaScript meetup that brings together developers of all skill levels in London for regular gatherings focused on JavaScript and related technologies.
 
 ## About Us
 
-London.js is more than just a meetup—we're a collaborative space where JavaScript enthusiasts can connect, learn, and grow together. Our monthly events feature talks from industry experts, hands-on workshops, and plenty of opportunities to network with fellow developers.
+London.js is more than just a meet-up. we're a collaborative space where JavaScript enthusiasts can connect, learn, and grow together. Our monthly events feature talks from industry experts with plenty of opportunities to network with fellow developers.
 
 ## Our Projects
 
 This organization hosts various projects related to our community:
 
-- Our [website](https://london.js.org) built with Astro (contributions welcome!)
+- Our [website](https://london.js.org) built with Claude and Astro (contributions welcome!)
 - Speaker presentation materials and demo projects
 - Community-contributed JavaScript projects
 - Resources and code samples from past meetups
